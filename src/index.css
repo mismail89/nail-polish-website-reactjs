@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btn{
+    background-color: #6D8B79;
+}
+h1{
+    color: #6D8B79;
+    font-family: "Playfair Display", serif;
+}
+h2{
+    color: #C5A46B;
+    font-family: "Playfair", serif;
+}
+h3{
+    color: white;
+    font-family: "Playfair", serif;
+
+}
+.polish-h4{
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: normal;
+}
+.bg-cl{
+    background-color: #F2EDE4;
+}
+.para{
+    color: white;
+  font-size: 15px;
+  line-height: 27px;
+  font-family: "Poppins", sans-serif;
+}

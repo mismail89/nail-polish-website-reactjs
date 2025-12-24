@@ -1,0 +1,33 @@
+
+.main-policy-section{
+    width: 100%;
+    padding: 40px 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.main-policy-section h3{
+    font-size: 60px;
+    color: black;
+}
+.main-policy-section p{
+    font-size: 17px;
+}
+
+.policy-text-section{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.policy-text-section h4{
+    font-size: 27px;
+    font-weight: 400;
+}
+
+/* // for mobile view /// */
+@media (max-width:767px) {
+    .main-policy-section{
+        width: 100%;
+        padding: 60px 3%;
+    }
+}

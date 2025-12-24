@@ -1,0 +1,231 @@
+.services-main-pages{
+    background-color: #EBE4D9;
+    width: 100%;
+    padding: 80px 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+    color: black;
+}
+.services-main-pages h3{
+    font-size: 35px;
+    color: black;
+    text-align: center;
+}
+.services-main-pages p{
+    font-size: 17px;
+}
+
+
+/* /// client section start here /// */
+
+.main-client-section{
+    background-color: #EBE4D9;
+    display: flex;
+    width: 100%;
+    padding: 50px 7%;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+}
+.main-client-section h3{
+    font-size: 35px;
+    color: black;
+}
+.main-client-section a{
+    width: 200px;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 4px;
+    font-size: 17px;
+}
+.main-client-section p{
+    font-size: 17px;
+}
+.main-client-section .checked-section{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+.checked-section .each-checked-section{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 3px;
+}
+.checked-section .each-checked-section p{
+    display: flex;
+    width: 100%;
+    text-align: start;
+}
+.each-checked-section h4{
+    font-size: 17px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: black;
+}
+.ans-question-services-section{
+    width: 100%;
+}
+.ans-question-services-section div{
+    width: 90%;
+    padding-left: 3%;
+}
+
+
+/* /// third page section start here // */
+
+.services-circle-img-section{
+    background-color: #EBE4D9;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    padding: 50px 0;
+}
+.section-details-img{
+    width: 55%;
+}
+.service-img-image-section{
+    flex: 1;
+}
+.service-img-image-section img{
+    border-radius: 50%;
+}
+.section-details-img{
+    padding: 0 30px 0 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.section-details-img h3{
+    font-size: 30px;
+    color: black;
+    display: flex;
+    width: 100%;
+    align-items: start;
+    font-weight: 500;
+}
+.section-details-img p{
+    font-size: 17px;
+}
+.section-details-img a{
+    width: 300px;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 4px;
+    font-size: 17px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* /// last services page section/// */
+.services-circle-img-section-second-part{
+      background: linear-gradient(
+  to left,
+  rgba(67, 66, 66, 0.6) 0%,   /* #938C8C with 60% opacity */
+  rgba(84, 83, 83, 0.8) 50%,  /* #938C8C with 80% opacity */
+  rgba(75, 74, 74, 0.9) 70%,  /* #938C8C with 90% opacity */
+  rgba(85, 84, 84, 0) 100%    /* fully transparent */
+);
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+    padding: 50px 0;
+    color: white;
+}
+.another-div-prt{
+    display: flex;
+}
+.service-img-image-section-second-part{
+    flex: 1;
+}
+.btn-service-sec{
+    width: 90%;
+    display: flex;
+    justify-content: end;
+    padding: 20px 0;
+    align-items: start;
+}
+.btn-service-sec a{
+    padding: 10px 60px;
+    border-radius: 4px;
+    font-size: 17px;
+    display: flex;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    text-align: center;
+    vertical-align: middle;
+}
+#secod-part-heading{
+    color: white;
+}
+#to-top{
+    margin-top: 20px;
+}
+/* for mobile view */
+
+@media (max-width:767px) {
+    .services-main-pages{
+        width: 100%;
+        padding: 60px 3%;
+    }
+    .another-div-prt{
+        flex-direction: column;
+    }
+    .services-main-pages h3{
+        font-size: 30px;
+    }
+    .services-main-pages p{
+        font-size: 15px;
+    }
+    .main-client-section{
+        width: 100%;
+        padding: 60px 3%;
+    }
+    .main-client-section h3{
+        font-size: 30px;
+    }
+    .main-client-section p{
+        font-size: 15px;
+    }
+    #check{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    #check h4{
+        font-size: 20px;
+        display: flex;
+        text-align: start;
+        width: 100%;
+    }
+    .services-circle-img-section, .services-circle-img-section-second-part{
+        width: 100%;
+        padding: 60px 3%;
+        flex-direction: column;
+        gap: 40px;
+    }
+    .section-details-img, .service-img-image-section{
+        width: 100%;
+        padding: 0;
+    }
+    .services-circle-img-section-second-part {
+    background: #C5A46B;
+    }
+    .ans-question-services-section{
+        width: 100%;
+        padding: 40px 2%;
+    }
+    .ans-question-services-section div{
+        width: 100%;
+        padding: 0;
+    }
+}

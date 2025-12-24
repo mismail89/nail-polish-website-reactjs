@@ -1,0 +1,100 @@
+.main-map-section{
+    display: flex;
+    flex-direction: column;
+    padding:  20px 5%;
+    background-color: #6D8B79;
+}
+.map-header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.map-header h3{
+    width: 90%;
+    font-size: 55px;
+    line-height: 60px;
+}
+.map-header h5{
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+.map-google-section{
+    display: flex;
+    background-color: white;
+    margin-top: 20px;
+}
+ .map-google-section .map-details-section{
+    width: 33%;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.map-details-section h5{
+    font-weight: 500;
+    padding: 20px 0;
+}
+
+.map-details-section h4{
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 0;
+}
+.map-details-section p{
+    width: 60%;
+    color: rgb(97, 95, 95);
+    margin-bottom: 10px;
+}
+.map-details-section a{
+    width: 200px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    text-align: center;
+    border: 0.5px solid grey;
+    color: green;
+}
+.map-details-section a:hover{
+    background-color: gainsboro;
+}
+.map-google-section .google-map{
+    flex: 1;
+    height: 450px;
+}
+
+
+/* /// for mobile views /// */
+
+@media (max-width:767px) {
+    .main-map-section{
+        width: 100%;
+        padding: 50px 3%;
+        text-align: center;
+        align-items: center;
+    }
+    .map-header{
+        width: 100%;
+    }
+    .map-header h3{
+        width: 100%;
+        font-size: 30px;
+        line-height: 1;
+    }
+    .map-google-section{
+        width: 100%;
+        flex-direction: column;
+        gap: 30px;
+    }
+    #map-details-mobile {
+        width: 100%;
+        display: flex;
+        padding: 0;
+        align-items: center;
+    }
+    #map-details-mobile hr{
+        width: 100%;
+    }
+
+
+}

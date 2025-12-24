@@ -1,0 +1,94 @@
+.main-banner-section{
+    padding:80px 8%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.main-banner-section .banner-heading-section{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-banner-section .banner-heading-section h4{
+    font-size: 50px;
+    font-weight: 500;
+    font-family: "Playfair Display", serif;
+}
+.main-banner-section .banner-heading-section button{
+    padding: 10px 25px;
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    border-radius: 4px;
+}
+.main-banner-section .banner-post-section{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 20px;
+}
+.main-banner-section .banner-post-section .banner-left-posting{
+    width: 50%;
+    height: 500px;
+    background: linear-gradient(to right,rgb(47, 47, 48),rgba(40, 36, 36, 0.2)), url('/images/banner.png');
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 10px;
+    padding: 40px 10px;
+    color: white;
+}
+.banner-left-posting h5{
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 27px;
+}
+
+.main-banner-section .banner-post-section .banner-right-posting{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    align-items: center;
+    gap: 20px;
+}
+.banner-right-posting img{
+    width: 200px;
+    border-radius: 20px;
+}
+.banner-right-posting .right-posting-conent{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 17px;
+    font-weight: 400;
+}
+
+/* /// for mobile view // */
+
+@media (max-width:767px) {
+    .main-banner-section{
+        width: 100%;
+        padding: 40px 3%;
+    }
+    .banner-heading-section{
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+    #banner-heading h4{
+        font-size: 30px;
+    }
+    .banner-post-section{
+        flex-direction: column;
+    }
+    .main-banner-section .banner-post-section .banner-left-posting{
+        width: 100%;
+    }
+    .main-banner-section .banner-post-section .banner-right-posting{
+        flex-direction: column;
+    }
+}

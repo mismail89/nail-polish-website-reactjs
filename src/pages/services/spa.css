@@ -1,0 +1,187 @@
+.main-padicure{
+    width: 100%;
+    padding: 60px 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+.main-padicure h3{
+    font-size: 35px;
+    color: black;
+    font-weight: 500;
+}
+.main-padicure p{
+    width: 90%;
+}
+.each-pedicure{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.second-pedicure{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.second-pedicure h5{
+    font-size: 18px;
+    font-weight: bold;
+    text-align: start;
+}
+.second-pedicure h5 span{
+    font-size: 15px;
+    font-weight: normal;
+}
+.second-pedicure h5 span a{
+    color: red;
+}
+.first-pedicure{
+    flex: 1;
+}
+.padicure-buttons{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+.padicure-buttons h1{
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.padicure-buttons .btn{
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 18px;
+    color: white;
+    border-radius: 4px;
+}
+
+.secod-pedicure-main-section{
+    background: 
+  linear-gradient(to right, 
+    rgba(207, 205, 205, 0.9) 0%, 
+    rgba(202, 196, 196, 0.9) 50%, 
+    rgba(207, 199, 199, 0.5) 70%, 
+    rgba(229, 224, 224, 0) 100%
+  ),
+  url('/images/faq-4.jpg');
+   background-repeat: no-repeat;
+  background-position: 75% center;
+  background-size: cover;
+  justify-content: center;
+  padding: 20px 5%;
+}
+.secod-pedicure-main-section a{
+    width: 250px;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 18px;
+    color: white;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.secod-pedicure-main-section h3{
+     font-size: 35px;
+    color: black;
+    font-weight: 500;
+}
+
+.third-pedicure-main-section{
+        background: 
+  linear-gradient(to right, 
+    rgba(207, 205, 205, 0.9) 0%, 
+    rgba(202, 196, 196, 0.9) 50%, 
+    rgba(207, 199, 199, 0.5) 70%, 
+    rgba(229, 224, 224, 0) 100%
+  ),
+  url('/images/faq-2.jpg');
+   background-repeat: no-repeat;
+  background-position: 75% center;
+  background-size: cover;
+  justify-content: center;
+  padding: 20px 5%;
+}
+.third-pedicure-main-section a{
+    width: 250px;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 18px;
+    color: white;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.third-pedicure-main-section h3{
+    font-size: 30px;
+    color: black;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.second-pedicure h5 span{
+    font-size: 17px;
+}
+.city-first-section{
+    width: 70%;
+}
+
+/* /// for mobile viesw /// */
+
+@media (max-width:767px) {
+    .main-padicure{
+        width: 100%;
+        padding: 40px 3%;
+    }
+    .city-first-section{
+        width: 100%;
+    }
+    .main-padicure h3{
+        font-size: 26px;
+    }
+    .main-padicure p{
+        width: 100%;
+    }
+    .each-pedicure{
+        flex-direction: column;
+    }
+    .second-pedicure{
+        width: 100%;
+    }
+    .padicure-buttons{
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+    .padicure-buttons h1 a{
+        font-size: 22px;
+    }
+    .padicure-buttons .btn{
+        width: 230px;
+        padding: 10px 0px;
+        font-size: 15px;
+    }
+    .secod-pedicure-main-section{
+          background: 
+  linear-gradient(to bottom, 
+    rgba(207, 205, 205, 0.9) 0%, 
+    rgba(202, 196, 196, 0.9) 50%, 
+    rgba(207, 199, 199, 0.5) 70%, 
+    rgba(229, 224, 224, 0) 100%
+  ),
+  url('/images/newbg.png');
+  padding: 30px 3%;
+    }
+    .third-pedicure-main-section{
+        padding: 30px 3%;
+    }
+    .secod-pedicure-main-section .each-pedicure .second-pedicure h3{
+        font-size: 30px;
+    }
+    .third-pedicure-main-section h3{
+        font-size: 30px;
+    }
+}

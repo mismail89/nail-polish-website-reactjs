@@ -1,0 +1,80 @@
+.main-footer-section{
+    padding: 40px 8%;
+    background: 
+    linear-gradient(to right, 
+    rgba(0, 0, 0, 600) 0%, 
+    rgba(0, 0, 0, 800) 60%, 
+    rgba(0, 0, 0, 0.5) 70%, 
+    rgba(0, 0, 0, 0) 100%
+  ),
+  url('/images/new-lst.png'); 
+   background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+.upper-footer-section{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 20px;
+}
+.upper-footer-section div{
+    flex:1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.upper-footer-section div a{
+    display: flex;
+    gap: 10px;
+    align-items: start;
+    font-size: 15px;
+    align-items: center;
+}
+.upper-footer-section h3{
+    font-size: 20px;
+    font-weight: 500;
+}
+.copyright-footer-section{
+    padding: 40px 0;
+}
+#footer-links{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 10px 0;
+}
+#footer-links a{
+    font-size: 20px;
+}
+
+/* /// for mobile views // */
+
+@media (max-width:767px) {
+    .main-footer-section{
+        width: 100%;
+        padding: 20px 3%;
+        background: 
+    linear-gradient(to top, 
+    rgba(0, 0, 0, 600) 0%, 
+    rgba(0, 0, 0, 0.8) 60%, 
+    rgba(0, 0, 0, 0.8) 70%, 
+    rgba(0, 0, 0, 0) 100%
+  ),
+  url('/images/post_1.png'); 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    }
+    .upper-footer-section{
+        flex-direction: column;
+        gap: 40px;
+    }
+    #footer-map iframe{
+        height: 230px;
+    }
+}
